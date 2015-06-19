@@ -1,0 +1,37 @@
+# Welcome to the ello2rss wiki!
+
+This was written in June 2015, the ello API is unstable so this may not work for long. It depends on the url http://ello.co/username.json serving up the feed in JSON. At the time of writing one had to be logged on to obtain the feed json. Who knows how long this will last.
+
+## Running the program
+
+`makerss.py -i filename > outputfile`
+
+## Depends on 
+
+Python, the shebang is #!/usr/bin/python
+
+The element conversions are driven by a list called attributes, currently converting 'created_at' & 'body'.
+
+## Known Errors
+
+My first language is COBOL and it shows.
+
+Currently the -i flag is overwritten by the default, ello.json
+
+I skip any non-text elements.
+
+Writing the link element into the RSS is not possible, the value is not held in the JSON file.
+
+There's another bug which is reported in stderr; this is feed dependent.
+
+## See also
+
+[http://wiki.davelevy.info/json-to-xml/](http://wiki.davelevy.info/json-to-xml/)
+
+
+
+
+
+
+
+
