@@ -1,6 +1,6 @@
 # Welcome to the ello2rss wiki!
 
-This was written in June 2015, the ello API is unstable so this may not work for long. It depends on the url http://ello.co/username.json serving up the feed in JSON. At the time of writing one had to be logged on to obtain the feed json. Who knows how long this will last.
+This was written in June 2015, the ello API is unstable so this may not work for long. It depends on the url http://ello.co/username.json serving up the feed in JSON. At the time of writing one had to be logged on to obtain the feed json. Who knows how long this will last. Also check the Known Errors section below, it's currently has a fatal bug for me.
 
 ## Running the program
 
@@ -16,13 +16,11 @@ The element conversions are driven by a list called attributes, currently conver
 
 My first language is COBOL and it shows.
 
-Currently the -i flag is overwritten by the default, ello.json
-
 I skip any non-text elements.
 
 Writing the link element into the RSS is not possible, the value is not held in the JSON file.
 
-There's another bug which is reported in stderr; this is feed dependent.
+There's another bug which is reported in stderr; this is feed dependent, it fails to translate a character for some reason. Also there's a bound check failure on manipulating the "Title", the code needs and exception handler.
 
 ## See also
 
