@@ -16,24 +16,18 @@ The element conversions are driven by a list called attributes, currently conver
 
 My first language is COBOL and it shows.
 
-I skip any non-text elements.
+The logic is tightly coupled to the ello JSON data model, also I skip any non-text elements.
 
 Writing the link element into the RSS is not possible, the value is not held in the JSON file. This causes a lint fail, it seems LINK/GUID are mandatory attributes. I use [https://validator.w3.org](https://validator.w3.org) to check the syntax.
 
 The lint test also picks up a bug on the output date attributes.
 
-It looks like it's not handling multi element posts i.e. in my case those with a picture. It generates two title & decription attributes per item; another lint failure. 
+It looks like it's not handling multi element posts i.e. in my case those with a picture. It generates two title & description attributes per item; another lint failure. 
 
-There's another bug which is reported in stderr; this is feed dependent, it fails to translate a character for some reason. Also in some cases there's a bound check failure on manipulating the "Title", the code needs an exception handler.
+There's another bug which is reported in stderr; it fails to translate a character for some reason because there is a unicode codec failure. 
 
 ## See also
 
 [http://wiki.davelevy.info/json-to-xml/](http://wiki.davelevy.info/json-to-xml/)
-
-
-
-
-
-
 
 
