@@ -34,6 +34,8 @@ It looks like it's not handling multi element posts i.e. in my case those with a
 
 Now that the unicode bug has been fixed, it maybe that the print item code should be collected as part of a single inline function.
 
+This program needs a "<generator>" element to record both the program name and the version number of the program.
+
 ## See also
 
 [http://wiki.davelevy.info/json-to-xml/](http://wiki.davelevy.info/json-to-xml/)
